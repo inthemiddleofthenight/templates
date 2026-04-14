@@ -45,11 +45,36 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="C">
+      <HintPath>..\..\..\..\..\C</HintPath>
+      <Private>True</Private>
+    </Reference>
     <Reference Include="EasyGelf.Log4Net, Version=0.5.2.101, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\EasyGelf.Log4Net.0.5.2.101\lib\net40\EasyGelf.Log4Net.dll</HintPath>
-    </Reference>
-    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
-      <HintPath>..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.CSharp" />
     <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
